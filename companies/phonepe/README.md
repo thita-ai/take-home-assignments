@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/practice/take-home/phonepe](https://thita.ai/practice/take-home/phonepe?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build an in-memory "standing instructions" service: a user can register a rule such as "pay 500 rupees from my wallet to merchant M on the 5th of every month". A scheduler

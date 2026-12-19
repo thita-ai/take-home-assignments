@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/box](https://thita.ai/practice/take-home/box?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Model a tiny cloud drive. Folders contain files and folders. Users and groups can have `viewer`, `editor` or `owner` permissions on any node, and permissions inherit down the tree unless a node explicitly overrides them. Implement `can(user, action, path)` for `read`, `write` and `share`, plus `move(path, new_parent)` that changes inherited permissions correctly.

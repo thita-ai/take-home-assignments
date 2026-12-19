@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *No public take-home has been reported for Zepto; this is a practice task in the style of its interviews.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/zepto](https://thita.ai/practice/take-home/zepto?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a feature of the kind a quick-commerce backend needs: an inventory feed with per-store stock, where updates arrive from stores and customers read stock levels. Updates may arrive out of order and duplicated. Implement `apply_update(store, sku, quantity, version)` and `get_stock(store, sku)`, and make reads cheap. Any language, in about two and a half hours.

@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *No public take-home has been reported for Glance; this is a practice task in the style of its interviews.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/glance](https://thita.ai/practice/take-home/glance?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a notification digest scheduler for a lock-screen product. Candidate notifications have a user, a topic, a priority and a ready time. Each user has quiet hours and a daily cap. Decide, given a stream of notifications and a clock, which ones are sent now, which are held to the end of quiet hours, and which are dropped or merged into a digest.

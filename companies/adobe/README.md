@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/adobe](https://thita.ai/practice/take-home/adobe?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Implement the core of an undo and redo history for a simple document editor, as a library with tests. A document is a list of text lines. Operations are insert line, delete line and replace line. Build the history with a command pattern or deltas, whichever you can defend. Use any language, in about three hours.

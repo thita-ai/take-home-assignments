@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/juspay](https://thita.ai/practice/take-home/juspay?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a thread-safe, size-bounded cache that loads missing values through a supplied loader function, with "single-flight" loading: if several threads ask for the same missing key at once, the loader runs once and every caller gets the result. Evict the least recently used entry when the cache is full. Use any language that supports threads.

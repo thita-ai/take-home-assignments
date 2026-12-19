@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/practice/take-home/amazon](https://thita.ai/practice/take-home/amazon?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 A warehouse system lets orders reserve units of a SKU before picking. `starter/reservations.py` has a `Ledger` that tracks stock and reservations. It never oversells, but it has the failures real systems hit: a retried request overwrites state, and reservations never expire.

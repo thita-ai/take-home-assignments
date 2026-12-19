@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/snyk](https://thita.ai/practice/take-home/snyk?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Part A. Build a feature-flag evaluator. A flag has an ordered list of targeting rules, an optional percentage rollout and a list of prerequisite flags that must evaluate to on first. Given a flag set and a user (id, country, plan), return each flag's value and the reason (which rule, which rollout bucket or which failed prerequisite).

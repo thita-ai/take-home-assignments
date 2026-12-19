@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *No public take-home has been reported for Urban Company; this is a practice task in the style of its interviews.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/urban-company](https://thita.ai/practice/take-home/urban-company?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a service-professional slot booking module. Professionals have weekly availability and skills; customers request a service at a time. Assign the best available professional, hold the slot, and release it if the booking is cancelled.

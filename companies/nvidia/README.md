@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/practice/take-home/nvidia](https://thita.ai/practice/take-home/nvidia?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Count requests per status code and per endpoint across a large set of web-server log chunks, in parallel, then explain performance. Write a function `count_logs(chunks, workers)` where each chunk is a list of lines like `GET /search 200 12ms`, returning a mapping from `(endpoint, status)` to a count, plus a benchmark script. The goal is a correct, measured and well-explained parallel design, not a record time. You may use any language; if you choose C or C++, use threads and no GPU.

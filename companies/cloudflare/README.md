@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/cloudflare](https://thita.ai/practice/take-home/cloudflare?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 `starter/edge_cache.py` has a `handle(request, origin, now, cache, ttl=60)` function that sits in front of a slow origin server. Today it passes every request straight through. Make it behave like a real edge cache: repeat GETs for the same URL within the TTL are answered without calling the origin, and the cache never serves something it should not.

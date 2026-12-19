@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/twitch](https://thita.ai/practice/take-home/twitch?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a chat moderation and stats engine for a live stream. Messages arrive in order with a timestamp, user, text and optional badge (`subscriber`, `moderator`). The engine enforces slow mode, filters banned words, and tracks the most used emotes in a sliding window.

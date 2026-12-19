@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/netlify](https://thita.ai/practice/take-home/netlify?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Write a small static-site build and redirect tool. Input is a folder of Markdown files and a `_redirects` file with lines of `from to status`, as web hosts commonly support. Output is a mapping you can serve from. Implement a resolver `resolve(path)` that returns either a rendered page or a redirect decision. Any language, in about four hours.

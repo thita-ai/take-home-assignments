@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/pinterest](https://thita.ai/practice/take-home/pinterest?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Given a list of pins, each with an id, a creator, a topic and a score, build a feed builder that returns the top K pins subject to diversity rules: at most two pins per creator and no more than half the feed from one topic. Implement `build_feed(pins, k)` and explain your handling when the rules make K impossible.

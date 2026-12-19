@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/mongodb](https://thita.ai/practice/take-home/mongodb?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a tiny in-memory document store. Documents are dictionaries with an `_id`. Support `insert`, `find(filter)` with equality, `$gt`, `$lt` and `$in` operators, simple projection of fields, and a secondary index on one field that speeds up equality lookups. Prove with a benchmark that the index helps, and that it stays correct after updates and deletes.

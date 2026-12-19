@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/slack](https://thita.ai/practice/take-home/slack?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 A teammate has opened a pull request that adds "coupon redemption" to a small shop API: a customer applies a code at checkout and gets a discount. Review the change below as you would for a real team. Write your review as a file, `REVIEW.md`, with a summary, a list of blocking comments, a list of non-blocking comments and one question for the author.

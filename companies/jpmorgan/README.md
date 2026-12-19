@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/jpmorgan](https://thita.ai/practice/take-home/jpmorgan?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Practise a 60-minute, two-problem set. Problem one: given account transactions `(account, day, amount)` where negative is a debit, return the accounts whose balance went below zero at any point, in order of first overdraft. Problem two: given a string of brackets and numbers like `3[a2[c]]`, expand it. Any language.

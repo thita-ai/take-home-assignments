@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/practice/take-home/goldman-sachs](https://thita.ai/practice/take-home/goldman-sachs?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Practise a two-problem, 90-minute set. Problem one: given a list of trades `(timestamp, symbol, quantity, price)` return, for each symbol, the volume-weighted average price in each non-overlapping window of `w` seconds. Problem two: given an order book as lists of bid and ask prices with quantities, return the best bid, best ask and spread after matching any crossing orders. You choose the language.

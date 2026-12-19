@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/practice/take-home/cisco](https://thita.ai/practice/take-home/cisco?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a small service that ingests device status events and answers questions about fleet health. Events look like `{"device": "sw-12", "ts": 1700000000, "status": "up"}`. Implement an in-memory store with an HTTP or function interface (your choice) that reports current status per device, flapping devices (more than N status changes in a window) and total downtime per device.

@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/cars24](https://thita.ai/practice/take-home/cars24?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build an in-memory auction service for used cars. Dealers place bids on a listing during an auction window. Rules: bids must beat the current highest bid by a minimum increment, a dealer cannot outbid themselves, and a bid in the last two minutes extends the auction by two minutes (anti-sniping).

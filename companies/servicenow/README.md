@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/practice/take-home/servicenow](https://thita.ai/practice/take-home/servicenow?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build an incident tracker with service-level timers. An incident has an id, a priority (1 to 4), an opened timestamp, a state (new, in progress, resolved) and an assignment group. Each priority has a response target and a resolution target, measured in business minutes (Monday to Friday, 09:00 to 17:00 in a single time zone, ignoring holidays).

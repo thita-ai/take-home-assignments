@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/practice/take-home/rippling](https://thita.ai/practice/take-home/rippling?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a small paid-time-off (PTO) balance engine as a library with a thin command-line wrapper. Employees accrue leave over time under a policy, request days off, and a manager approves or denies. Use any language, about three hours.

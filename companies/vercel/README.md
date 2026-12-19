@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/vercel](https://thita.ai/practice/take-home/vercel?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a monorepo build planner. A repository has several packages, each described by a small JSON file listing its name, its source folder and the packages it depends on. `plan <repo> [--base manifest.json]` hashes every package's files, compares the hashes with a stored manifest from the previous run, and prints which packages are affected: those whose files changed, plus every package that depends on them directly or indirectly. It prints the affected packages in a valid build order (dependencies first). `--save` writes the new manifest.

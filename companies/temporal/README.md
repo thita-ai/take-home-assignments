@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/temporal](https://thita.ai/practice/take-home/temporal?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a miniature workflow engine. A workflow is a list of steps; each step is a function that may fail. The engine runs steps in order, persists progress to a JSON file after each step, retries a failed step with a backoff policy, and, if the process is killed and restarted, resumes from the first incomplete step without repeating a completed one.

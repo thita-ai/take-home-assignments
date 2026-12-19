@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/vmware](https://thita.ai/practice/take-home/vmware?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 A backup service keeps point-in-time snapshots of virtual machines. Each snapshot has a VM id and a timestamp (integer seconds). A retention policy says: keep the newest `hourly` snapshots in distinct hours, the newest `daily` in distinct days, the newest `weekly` in distinct weeks (weeks start on Monday, UTC), and always keep the single most recent snapshot of each VM. A snapshot kept for any reason counts once. Write `retain(snapshots, policy)` returning the set of snapshot ids to keep, and `expired(snapshots, policy)` returning the ids safe to delete, sorted.

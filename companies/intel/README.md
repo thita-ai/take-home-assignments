@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/intel](https://thita.ai/practice/take-home/intel?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Implement a fixed-size ring buffer with an API like a hardware queue: `push`, `pop`, `peek`, `__len__`, with a capacity set at construction. A full buffer rejects pushes with a defined behaviour (configurable: raise, drop newest or overwrite oldest). Then build a small simulation where a producer and a consumer run at different rates and report dropped items.

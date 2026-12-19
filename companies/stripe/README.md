@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/practice/take-home/stripe](https://thita.ai/practice/take-home/stripe?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 `starter/payments.py` is a small payments ledger. `charge` takes an idempotency key and an amount in minor units; `refund` returns the remaining balance. The baseline creates a second charge when a key is repeated, which in a payments system means charging a customer twice.

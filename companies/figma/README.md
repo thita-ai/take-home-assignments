@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/figma](https://thita.ai/practice/take-home/figma?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a small versioned configuration store with branches and a three-way merge. A config is a flat map of string keys to string values. You can `commit(branch, changes)` where changes set or delete keys, create a branch from another branch's head, and `merge(source, target)`. Merge compares both heads against their nearest common ancestor and combines the changes, reporting conflicts instead of guessing. Use any language; TypeScript or Python both suit.

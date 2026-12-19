@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/sentry](https://thita.ai/practice/take-home/sentry?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build an error grouper. Given a stream of error events, each with a message, an exception type and a stack trace (list of frames: file, function, line), assign each event to an issue group so that the same underlying bug lands in one group even when messages differ (for instance, they contain ids or timestamps). Report, per group, the count, first and last seen, and a representative event.

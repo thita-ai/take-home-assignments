@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/linear](https://thita.ai/practice/take-home/linear?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a small chores board for a shared flat. Chores repeat on a schedule (daily, weekly on given days), members claim a chore for a date, can swap a claimed chore with another member, and mark it done or skipped. The board keeps a history of every change and shows what changed since a member last looked. Choose any stack you like, and keep the UI optional: a well-designed command-line or library API counts, if you explain it.

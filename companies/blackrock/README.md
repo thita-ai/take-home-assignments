@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/practice/take-home/blackrock](https://thita.ai/practice/take-home/blackrock?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Practise a 120-minute set with four parts. (1) Return the longest run of consecutive days with positive returns from a list of daily returns. (2) A SQL part: given tables `trades(id, account, symbol, qty, price)` and `accounts(id, region)`, write queries for notional per region and the top symbol per account. (3) Recursion: total market value of nested portfolios, where a portfolio holds positions and sub-portfolios. (4) A small object-oriented design: a `Position`, `Portfolio` and `RiskRule` interface where rules can be added without editing the portfolio.

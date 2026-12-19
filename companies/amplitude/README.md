@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/amplitude](https://thita.ai/practice/take-home/amplitude?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 A courier logs scans as `(parcel_id, stage, timestamp)` with stages such as `picked_up`, `sorted`, `out_for_delivery`, `delivered`. Implement `sla_report(scans, stages, sla_seconds)` that counts how many parcels completed the stages in order with each stage reached within `sla_seconds` of the previous one, and reports, for each adjacent pair of stages, how many parcels were late or never arrived. Then implement `redelivery_rate(scans, days)`: of parcels that had a `delivery_failed` scan, the share that reached `delivered` within `days` days.

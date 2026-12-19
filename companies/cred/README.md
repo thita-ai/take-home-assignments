@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/practice/take-home/cred](https://thita.ai/practice/take-home/cred?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a configurable Tic-Tac-Toe-style game engine: board size n by n, k in a row to win, p players, and a pluggable move source (human or a simple bot). The engine only knows rules, not input or display. Use any language, in about 2.5 hours, and expect to extend it in a review.

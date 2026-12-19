@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *No public take-home has been reported for MakeMyTrip; this is a practice task in the style of its interviews.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/makemytrip](https://thita.ai/practice/take-home/makemytrip?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a flight search filter and ranking module. Flights have an origin, destination, departure and arrival times, price and stops. Support filtering by price range, stops and departure window, and rank results by price, duration or a blend; connecting itineraries must have a minimum layover.

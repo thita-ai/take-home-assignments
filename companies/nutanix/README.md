@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/nutanix](https://thita.ai/practice/take-home/nutanix?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Practise a three-hour set. (1) Merge `k` sorted lists of integers into one sorted list in O(n log k). (2) Reorder a singly linked list `L0, L1, ..., Ln` in place into `L0, Ln, L1, Ln-1, ...`. (3) Given a binary tree and two node values, return their lowest common ancestor, or none if either is missing. (4) A plain-JavaScript or React type-ahead search box over a fixed list of 1,000 names, with a debounced filter, keyboard navigation of the results with arrow keys and Enter, and a clear button. Any language for 1 to 3.

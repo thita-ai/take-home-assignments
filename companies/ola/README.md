@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/practice/take-home/ola](https://thita.ai/practice/take-home/ola?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build the matching core of a ride service. Drivers report their location and availability. A rider requests a ride from a point. The service assigns the nearest available driver within a maximum distance and marks that driver busy until the trip ends.

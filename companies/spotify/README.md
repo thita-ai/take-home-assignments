@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/spotify](https://thita.ai/practice/take-home/spotify?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 You have a log of listening events: `user,track,ts,seconds_played`. Write a module that produces (a) each user's top five tracks by total seconds, (b) for each track the number of distinct users who played it for at least 30 seconds, and (c) "sessions", where a gap of more than 30 minutes between a user's events starts a new session, reporting the session count per user.

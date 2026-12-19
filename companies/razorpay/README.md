@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/razorpay](https://thita.ai/practice/take-home/razorpay?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build an in-memory coupon and discount engine for a checkout. Coupons have a code, a type (percentage or flat), a minimum cart value, a maximum discount, an expiry and a usage limit per user. `apply(cart, code, user, now)` returns the discounted total or a specific reason it was rejected.
