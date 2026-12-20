@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/citrix](https://thita.ai/take-home-assignments/citrix?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Implement a `Scheduler` with `add(task_id, priority, delay, depends_on)`, `next_ready(now)` and `complete(task_id, now)`. A task is ready when its start time has arrived (`now >= added_at + delay`) and everything it depends on has completed; `next_ready` returns the highest-priority ready task, breaking ties by insertion order. Reject dependency cycles at `add` time.

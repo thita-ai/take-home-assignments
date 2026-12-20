@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/visa](https://thita.ai/take-home-assignments/visa?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Write a function that validates card numbers and groups them by network. Given a list of card-number strings (digits, possibly with spaces or dashes), return for each its cleaned digits, whether it passes the Luhn checksum, and a guessed network from the leading digits and length (use the simple, documented prefix rules you choose and state them). Then write a function that finds, in a stream of (card, amount) transactions, any card with three or more transactions within 60 seconds.

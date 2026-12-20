@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *No public take-home has been reported for Reddit; this is a practice task in the style of its interviews.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/reddit](https://thita.ai/take-home-assignments/reddit?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build an in-memory comment thread. Comments have an id, a parent id (or none for top level), an author, a body, a score and a creation time. Provide a function that returns the visible tree for a post given a sort mode, a depth limit and a per-level child limit, with a "more replies" marker where children were cut.

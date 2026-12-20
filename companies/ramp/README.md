@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/ramp](https://thita.ai/take-home-assignments/ramp?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a hold-queue engine for a library. Each title has a number of copies. Members place holds; when a copy is returned it goes to the first waiting member, who then has a fixed number of days to collect it before it passes to the next in line. Given a stream of events (hold placed, copy returned, hold collected, hold cancelled, day passed), the engine reports each hold's state: waiting at a position, ready for pickup until a date, collected, expired or cancelled. You choose the language and layout; a Python skeleton is not provided for this one, so start with a data model and tests.

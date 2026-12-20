@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/duolingo](https://thita.ai/take-home-assignments/duolingo?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 `SpacedReview` schedules vocabulary review. Each word has an interval in days; a correct answer doubles the interval, an incorrect one resets it to one day. Implement a scheduler with `answer(word, correct, today)` and `due(today)`, then review a provided buggy version of the same scheduler: write down at least four defects you find by reading it, before running anything.

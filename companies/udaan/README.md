@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/udaan](https://thita.ai/take-home-assignments/udaan?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build an order allocation service for a B2B marketplace. Warehouses hold stock of products. A retailer places an order of several lines. The service allocates each line from warehouses by a strategy, reserves stock, and reports what was fulfilled and what is short.

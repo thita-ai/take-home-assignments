@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/sap](https://thita.ai/take-home-assignments/sap?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a small REST-style service layer (no web framework required; plain functions that take and return dictionaries are fine) for purchase invoice approval. An invoice has an amount and currency. Approval rules depend on amount: small invoices need one approver, larger ones two, the largest need a finance director. Use any language, in about four hours.

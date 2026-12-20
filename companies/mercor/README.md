@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/mercor](https://thita.ai/take-home-assignments/mercor?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 `starter/cache.py` puts a `ReadThroughCache` in front of a slow `loader(key)`. The baseline calls the loader every time. Build the caching logic and measure its effect with a fake clock and two access patterns. No target is given: decide whether you are optimising hit rate, memory or freshness, and say so.

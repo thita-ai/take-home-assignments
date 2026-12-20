@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/instacart](https://thita.ai/take-home-assignments/instacart?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 `starter/substitute.py` has `pick_substitute(wanted, catalog)`. Given an out-of-stock item and a catalog, it returns the in-stock item in the same category with the closest price, or `None`. Real shoppers have dietary needs and brand loyalty, and a replacement that ignores either makes a customer angry.

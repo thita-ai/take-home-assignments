@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/monzo](https://thita.ai/take-home-assignments/monzo?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Write a small tool that turns standing orders into the payments that are due in a date range, then submits them. You choose the language. A standing order has an `id`, an `account`, an `amount_minor` (integer), a `currency`, a `day_of_month` (1 to 31), a `start` date and an optional `end` date. Submission goes through an injected function, `submit(payment, idempotency_key)`, which may raise a transient error. The tool must never make a real network call in its tests.

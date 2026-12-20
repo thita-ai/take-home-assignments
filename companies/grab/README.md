@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/grab](https://thita.ai/take-home-assignments/grab?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 A bike-share operator has stations at `(lat, lon)` with a changing count of available bikes. Implement a `StationIndex` with `add_station(id, lat, lon, bikes)`, `set_bikes(id, bikes)` and `nearest(lat, lon, k, min_bikes)`, which returns the `k` closest stations that have at least `min_bikes` bikes, with their distances in metres. Use a spatial index you build (for example a uniform grid with ring-by-ring search) rather than scanning every station, and compare it with a brute-force version.

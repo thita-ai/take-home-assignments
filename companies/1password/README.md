@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/1password](https://thita.ai/take-home-assignments/1password?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a vault access resolver. Users belong to groups. Vaults are shared with users or groups at a permission level (`view`, `edit`, `manage`). A user can reach a vault directly and through several groups, and the highest level wins, unless a vault has an explicit `deny` for that user, which wins over everything. Given the data, answer: what can this user do in this vault, and why?

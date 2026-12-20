@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/planetscale](https://thita.ai/take-home-assignments/planetscale?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a tiny durable key-value store with a write-ahead log. `put` and `delete` append a record to a log file before they change the in-memory table; on start-up the store rebuilds its state by replaying the log. The log can end with a half-written record after a crash, and the store must recover cleanly. Periodically the store compacts the log into a snapshot.

@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/canva](https://thita.ai/take-home-assignments/canva?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build the core of a design canvas. A page holds rectangles and text boxes, each with a position, size and layer. Users can add, move, resize, delete and reorder elements. Every action can be undone and redone. When an element is dragged, it snaps to the page edges and to the edges and centres of other elements if within a threshold.

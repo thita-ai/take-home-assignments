@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *No public take-home has been reported for InMobi; this is a practice task in the style of its interviews.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/inmobi](https://thita.ai/take-home-assignments/inmobi?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a small ad-selection service in memory. Campaigns have a bid, a daily budget and targeting rules (country, platform). Given a request, return the highest-eligible campaign, charge its budget, and stop serving it when the budget is spent.

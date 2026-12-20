@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/netflix](https://thita.ai/take-home-assignments/netflix?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 `starter/playback.py` turns playback start and stop events into watch seconds per title. The baseline pairs each start with the next stop for the same user and title. Midway through, imagine a message from the product owner: sessions can be missing a stop, a second start can arrive before a stop, and a session cannot reasonably be longer than a cap.

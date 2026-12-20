@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/browserstack](https://thita.ai/take-home-assignments/browserstack?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a test-session scheduler. Customers submit test runs that each need one device of a given type (browser plus version, or phone model). A pool of devices has limited capacity. Allocate sessions fairly, queue what cannot run, and free devices when sessions end.

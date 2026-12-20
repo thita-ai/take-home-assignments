@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/akamai](https://thita.ai/take-home-assignments/akamai?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Write an in-process model of an edge cache. Requests for objects arrive with a key, a size in bytes, and a "time to live" chosen by the origin. The cache has a byte capacity. When it is full it evicts the least recently used objects. Objects can be tagged, and an operator can purge every object with a given tag.

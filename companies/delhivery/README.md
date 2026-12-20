@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/delhivery](https://thita.ai/take-home-assignments/delhivery?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a routing helper for a delivery hub. Given a list of parcels with `(id, pincode, weight_kg, deadline_hour)` and riders with a capacity in kg, assign parcels to riders so that no rider exceeds capacity and the number of parcels delivered before their deadlines is maximised using a greedy rule you can defend. Any language, about three hours.

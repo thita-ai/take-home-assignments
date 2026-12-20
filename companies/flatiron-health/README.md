@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/flatiron-health](https://thita.ai/take-home-assignments/flatiron-health?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 You receive a CSV of synthetic treatment events: `patient_id,date,event,drug`. Events include `diagnosis`, `start`, `stop` and `visit`. Build a script that turns each patient's events into lines of therapy: a line starts at a `start`, absorbs further starts of drugs within 28 days of the first start in that line as part of the same regimen, and ends at the matching `stop`. A new line begins when a start falls outside that window.

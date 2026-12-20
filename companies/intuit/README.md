@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/intuit](https://thita.ai/take-home-assignments/intuit?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 `starter/books.py` turns a list of bank transactions into a monthly report: money in, money out and spend by category. Categories come from keyword rules. The baseline is correct for clean data. Real bank feeds contain duplicates, refunds and vendors that the built-in rules have never seen.

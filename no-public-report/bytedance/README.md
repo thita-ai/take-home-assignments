@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *No public take-home has been reported for ByteDance; this is a practice task in the style of its interviews.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/bytedance](https://thita.ai/take-home-assignments/bytedance?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a feed ranking and de-duplication module. Videos have an engagement score and a creator; a user's feed must be sorted by score, never show a video the user has already seen, and not show more than two videos from the same creator in a row.

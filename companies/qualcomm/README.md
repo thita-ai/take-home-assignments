@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/qualcomm](https://thita.ai/take-home-assignments/qualcomm?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 A radio sends a byte stream made of frames. Each frame is a two-byte sync marker, a one-byte type, a two-byte big-endian payload length, the payload and a checksum byte (the XOR of the type, length and payload bytes). Bytes can be dropped or corrupted in transit. Write a decoder that is fed arbitrary chunks of bytes and yields valid frames, recovering after damage.

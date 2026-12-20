@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/zapier](https://thita.ai/take-home-assignments/zapier?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a small command-line tool that imports a CSV file of contacts, validates and de-duplicates it, and writes a clean file plus a rejects report. Use Python or JavaScript, in about four hours, and submit it as a branch with a PR description. The spec is deliberately short, so you will have to decide some things yourself and write your assumptions down.

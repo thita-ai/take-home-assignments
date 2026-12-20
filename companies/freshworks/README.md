@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/freshworks](https://thita.ai/take-home-assignments/freshworks?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build the core of a helpdesk: tickets with a priority, a status and a service-level deadline. Tickets are stored as an append-only JSONL event log, and current state is rebuilt by replaying it. A function reports which tickets are about to breach their deadline, and a business-hours calendar controls how deadlines are computed.

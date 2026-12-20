@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *No public take-home has been reported for Paytm; this is a practice task in the style of its interviews.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/paytm](https://thita.ai/take-home-assignments/paytm?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Design and build, in about three hours, an in-memory wallet service with a clean API: create a wallet, top up, pay another wallet, and list a wallet's transactions. It should be easy to extend and easy to test. Use any language; the focus is on structure, correctness and tests, as in machine coding rounds.

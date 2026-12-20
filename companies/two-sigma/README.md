@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/two-sigma](https://thita.ai/take-home-assignments/two-sigma?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 A lab has numbered machines 0, 1, 2, ... and a list of jobs `(start, end)` arriving sorted by start. Implement `assign_machines(jobs)` that gives each job the lowest-numbered machine that is free at its start time (a machine is free at the instant a job on it ends), opening a new machine only when none is free, and returns the assignment plus the peak number of machines used. Then implement `rolling_stats(prices, window)` that returns, for each position, the rolling mean and the rolling maximum, in linear time.

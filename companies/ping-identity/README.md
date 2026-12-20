@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/ping-identity](https://thita.ai/take-home-assignments/ping-identity?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a thread-safe authorization code store, the kind used in an OAuth-style login flow. A client asks the store to issue a single-use code bound to a user, a client id and a redirect URI. Later the client redeems the code. A code expires, can be redeemed once, and if a used code is presented again, every token already issued for it must be flagged as compromised.

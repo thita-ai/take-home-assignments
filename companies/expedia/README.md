@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/expedia](https://thita.ai/take-home-assignments/expedia?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a loyalty-points wallet. Members earn points in batches; each batch has an amount and a validity window that is half-open: usable from `earned_on` (inclusive) to `expires_on` (exclusive). A redemption spends points from the batches that expire soonest first. A member's balance must never go negative.

@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/honeycomb](https://thita.ai/take-home-assignments/honeycomb?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a tiny trace analyser. Input is a list of spans, each with `trace_id`, `span_id`, `parent_id` (or none), `service`, `start_ms` and `duration_ms`. Produce, for a given trace, a text tree of the spans and the critical path (the chain of spans whose durations explain the end-to-end time). Use any language, about 1.5 to 3 hours.

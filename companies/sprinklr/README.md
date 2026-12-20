@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/sprinklr](https://thita.ai/take-home-assignments/sprinklr?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a support-ticket escalation queue. Tickets arrive with an id, a priority (1 is most urgent) and a service-level deadline in seconds. `add(ticket, now)` enqueues a ticket; `next_ticket(now)` returns the ticket an agent should handle next: the most urgent priority among tickets whose deadline has not passed, ties broken by earliest deadline; `escalate_overdue(now)` returns every ticket whose deadline has passed, each with its priority raised by one level (never above 1), and returns it to the queue with a fresh deadline. Tickets can be resolved (`resolve(id)`) at any time. Do not use a sorted-list rescan on every call, and write the heap yourself, with no heap library.

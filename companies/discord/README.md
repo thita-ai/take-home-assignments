@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/discord](https://thita.ai/take-home-assignments/discord?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a small in-memory job queue with a status feed: producers submit jobs to named queues, workers claim and complete or fail them, failed jobs retry a limited number of times, and watchers subscribe to a queue's status feed and can also page through its history.

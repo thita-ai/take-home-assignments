@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/airbyte](https://thita.ai/take-home-assignments/airbyte?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Write a tiny data connector. A fake source returns records in pages with an updated-at field. Your connector reads them incrementally, writes to a fake destination, and checkpoints state so a failed run resumes without duplicating or missing records.

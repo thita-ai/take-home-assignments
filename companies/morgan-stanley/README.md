@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/morgan-stanley](https://thita.ai/take-home-assignments/morgan-stanley?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a small limit order book. Orders are buy or sell with a price and quantity. A new order matches against the best opposite orders, with price-time priority, and any unmatched remainder rests in the book.

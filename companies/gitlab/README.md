@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/gitlab](https://thita.ai/take-home-assignments/gitlab?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Part A. Build a merge-request approval engine. A project has rules such as "any change under `db/` needs one approval from the database group" and "every merge request needs two approvals, at least one from a code owner". Given a merge request (changed file paths, author, approvals so far) and the rules, decide whether it can merge and, if not, list exactly what is missing.

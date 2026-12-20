@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/fastly](https://thita.ai/take-home-assignments/fastly?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Part A: implement a thread-safe connection pool. `Pool(factory, max_size, clock)` hands out connections with `acquire(timeout)` and takes them back with `release(conn)`. It creates connections lazily up to `max_size`, blocks callers when all are in use, raises a timeout error if none frees up in time, and discards a released connection that a `healthy(conn)` check rejects (the next acquire creates a fresh one). Part B: review a flawed pool of roughly 150 lines (write one yourself with planted flaws, or swap with a friend), listing every defect you find before running anything.

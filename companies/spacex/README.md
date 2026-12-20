@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/spacex](https://thita.ai/take-home-assignments/spacex?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Build a tool that reads a telemetry file and reports sensor health. Each line is `time_ms,sensor_id,value` with `value` possibly blank or `NaN`. Write the tool in a language of your choice. It should be fast enough for a million lines and honest about bad data.

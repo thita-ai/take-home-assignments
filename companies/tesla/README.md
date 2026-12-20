@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/tesla](https://thita.ai/take-home-assignments/tesla?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 A service centre books jobs into bays. Jobs arrive as CSV: `job_id,start,end` (integer minutes, half-open, so a job ending at 60 and one starting at 60 can share a bay). Write `schedule(csv_text)` in `starter/bays.py` that assigns every job to a bay with no overlap in a bay, using as few bays as possible. The baseline works only when rows are sorted and well formed, and it scans every open bay for each job.

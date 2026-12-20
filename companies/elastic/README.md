@@ -12,6 +12,10 @@ last_reviewed: 2026-12-13
 
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
+<!-- SOLUTION:START -->
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/elastic](https://thita.ai/take-home-assignments/elastic?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+<!-- SOLUTION:END -->
+
 ### Problem statement
 
 Implement an inverted index in Java-style design, though you may write it in Python: add documents, remove documents and run boolean queries (`AND`, `OR`, `NOT`) over terms, returning matching document ids in sorted order. Then review a provided pull request description of a change to the tokenizer and write review comments as you would on a real PR.
