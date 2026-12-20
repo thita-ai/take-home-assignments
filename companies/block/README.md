@@ -13,7 +13,7 @@ last_reviewed: 2026-12-13
 *Practice task modelled on what candidates report about this take-home from different sources; written fresh to avoid NDA issues.*
 
 <!-- SOLUTION:START -->
-**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/practice/take-home/block](https://thita.ai/practice/take-home/block?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+**Worked solution** (the approach, tested code, diagrams and review-call questions; free): [thita.ai/take-home-assignments/block](https://thita.ai/take-home-assignments/block?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
 <!-- SOLUTION:END -->
 
 ### Problem statement

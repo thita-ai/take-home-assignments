@@ -11,7 +11,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 START, END = "<!-- INDEX:START -->", "<!-- INDEX:END -->"
 SOL_START, SOL_END = "<!-- SOLUTION:START -->", "<!-- SOLUTION:END -->"
 BLOG = "https://thita.ai/blog/take-homes/{slug}-take-home-assignment?utm_source=github&utm_medium=readme&utm_campaign=take_homes"
-SOLUTION = "https://thita.ai/practice/take-home/{slug}?utm_source=github&utm_medium={medium}&utm_campaign=take_homes_solutions"
+SOLUTION = "https://thita.ai/take-home-assignments/{slug}?utm_source=github&utm_medium={medium}&utm_campaign=take_homes_solutions"
 
 
 def front(path):
@@ -48,7 +48,7 @@ def solution_block(slug, access):
     note = "free" if access == "free" else "on Thita.ai paid plans"
     url = SOLUTION.format(slug=slug, medium="company_readme")
     return (f"{SOL_START}\n**Worked solution** (the approach, tested code, diagrams and review-call questions; {note}): "
-            f"[thita.ai/practice/take-home/{slug}]({url})\n{SOL_END}")
+            f"[thita.ai/take-home-assignments/{slug}]({url})\n{SOL_END}")
 
 
 def company_dirs():

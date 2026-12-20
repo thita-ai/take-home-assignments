@@ -13,7 +13,7 @@ last_reviewed: 2026-12-13
 *No public take-home has been reported for Zomato; this is a practice task in the style of its interviews.*
 
 <!-- SOLUTION:START -->
-**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/practice/take-home/zomato](https://thita.ai/practice/take-home/zomato?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
+**Worked solution** (the approach, tested code, diagrams and review-call questions; on Thita.ai paid plans): [thita.ai/take-home-assignments/zomato](https://thita.ai/take-home-assignments/zomato?utm_source=github&utm_medium=company_readme&utm_campaign=take_homes_solutions)
 <!-- SOLUTION:END -->
 
 ### Problem statement
