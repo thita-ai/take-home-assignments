@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate the company index in README.md from companies/*/README.md front matter (+ data/companies.csv for volume order).
 
-Also keeps the worked-solution links in step with data/solutions.csv (slug,access): a Solution column in the index,
+Also keeps the worked-solution links in step with data/solutions.csv (slug): a Solution column in the index,
 and one line under "## Practice assignment" in each company README whose solution is published on thita.ai.
 
 Run from anywhere: python3 scripts/build_index.py [--check]. --check exits 1 if anything is out of date."""
@@ -31,23 +31,22 @@ def order():
 
 
 def solutions():
-    """slug -> 'free' | 'paid' for companies whose worked solution is published."""
+    """Slugs of the companies whose worked solution is published."""
     p = ROOT / "data" / "solutions.csv"
     if not p.exists():
-        return {}
-    return {r["slug"]: r["access"] for r in csv.DictReader(open(p))}
+        return set()
+    return {r["slug"] for r in csv.DictReader(open(p))}
 
 
 def solution_cell(slug, sols):
     if slug not in sols:
         return ""
-    return f"[{'free' if sols[slug] == 'free' else 'paid'}]({SOLUTION.format(slug=slug, medium='readme')})"
+    return f"[Solution]({SOLUTION.format(slug=slug, medium='readme')})"
 
 
-def solution_block(slug, access):
-    note = "free" if access == "free" else "on Thita.ai paid plans"
+def solution_block(slug):
     url = SOLUTION.format(slug=slug, medium="company_readme")
-    return (f"{SOL_START}\n**Worked solution** (the approach, tested code, diagrams and review-call questions; {note}): "
+    return (f"{SOL_START}\n**Worked solution** (the approach, tested code, diagrams and review-call questions): "
             f"[thita.ai/take-home-assignments/{slug}]({url})\n{SOL_END}")
 
 
@@ -65,7 +64,7 @@ def company_readme_text(d, sols):
     new = re.sub(re.escape(SOL_START) + ".*?" + re.escape(SOL_END) + r"\n\n", "", text, flags=re.S)
     if d.name in sols:
         new = re.sub(r"(## Practice assignment\n\n(?:\*[^\n]*\*\n\n)?)",
-                     lambda m: m.group(1) + solution_block(d.name, sols[d.name]) + "\n\n", new, count=1)
+                     lambda m: m.group(1) + solution_block(d.name) + "\n\n", new, count=1)
     return text, new
 
 
@@ -76,13 +75,13 @@ def table(sols):
         rows.append((rank.get(d.name, 10**6), f"{d.parent.name}/{d.name}", front(d / "README.md")))
     # Companies with no public take-home report go last.
     rows.sort(key=lambda r: (r[1].startswith("no-public-report/"), r[0], r[1]))
-    lines = ["| Company | Reported format | Time box | Starter | Blog | Solution |", "|---|---|---|---|---|---|"]
+    lines = ["| Company | Solution | Reported format | Time box | Starter | Blog |", "|---|---|---|---|---|---|"]
     for _, rel, f in rows:
         slug = rel.split("/", 1)[1]
         starter = "[yes](%s/starter)" % rel if (ROOT / rel / "starter").exists() else ""
         fmt = f.get("reported_format", "unknown").replace("|", "/")
-        lines.append(f"| [{f.get('company', slug)}]({rel}) | {fmt} | {f.get('time_box', 'unknown').replace('|', '/')} | "
-                     f"{starter} | [post]({BLOG.format(slug=slug)}) | {solution_cell(slug, sols)} |")
+        lines.append(f"| [{f.get('company', slug)}]({rel}) | {solution_cell(slug, sols)} | {fmt} | {f.get('time_box', 'unknown').replace('|', '/')} | "
+                     f"{starter} | [post]({BLOG.format(slug=slug)}) |")
     return f"{START}\n\n{len(rows)} companies.\n\n" + "\n".join(lines) + f"\n\n{END}"
 
 
